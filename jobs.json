@@ -1,0 +1,93 @@
+{
+  "date": "2026-12-03",
+  "at": 1796344800000,
+  "atText": "19:45",
+  "from": "ai-brief",
+  "updatedBy": "gen_jobs",
+  "items": {
+    "public": [
+      {
+        "t": "山东省卫生科技与人才发展中心2026年度公开招聘（2人 · 专业技术初级岗）",
+        "src": "山东省人力资源和社会保障厅",
+        "url": "https://hrss.shandong.gov.cn/articles/ch00232/202612/9a5f2539-7f54-473d-91d5-1584988f79ba.shtml",
+        "why": "省属公益一类事业单位，初级岗 38 岁以下、应届可报；报名 12/3—12/9，公告里带完整岗位汇总表",
+        "deadline": "2026-12-09",
+        "region": "济南"
+      },
+      {
+        "t": "2026年东昌府区教育事业单位公开招聘工作人员简章",
+        "src": "聊城市东昌府区人民政府",
+        "url": "http://www.dongchangfu.gov.cn/site_dcfqjytyjf/channel_kf_dcfqjytyjf_64e5bfc7a1bb1cc664ffd3a1/doc_6b0fe909dac402c261d49a2d.html",
+        "why": "教师编，网上报名 12/7—12/11、12/12 缴费、1/6 打准考证；适合师范类学生，也能当「教师招聘时间轴」样板讲给学生",
+        "deadline": "2026-12-11",
+        "region": "聊城"
+      },
+      {
+        "t": "2026年度山东服装职业学院公开招聘工作人员公告（28人）",
+        "src": "山东服装职业学院",
+        "url": "https://sd.offcn.com/html/2026/12/602733.html",
+        "why": "高职院校 28 个岗位，控制总量备案制；报名 12/7—12/12，适合本科应届 + 硕士",
+        "deadline": "2026-12-12",
+        "region": "泰安"
+      },
+      {
+        "t": "聊城市文化和旅游局所属事业单位公开招聘（4人 · 杂技/豫剧/京剧演员）",
+        "src": "聊城市文化和旅游局",
+        "url": "https://mp.weixin.qq.com/s?__biz=MzkxNTc1MjkyNQ==&mid=2247631935&idx=3&sn=b31ca658c9c9855ffbbeb518a1eb4c1c",
+        "why": "艺术类专业对口岗（中专及以上可报），仅面试不笔试；报名 12/7—12/11，适合艺术类学生练手",
+        "deadline": "2026-12-11",
+        "region": "聊城"
+      }
+    ],
+    "campus": [
+      {
+        "t": "富泽人寿保险股份有限公司2027届校园招聘（40人 · 总部管培生/专业岗）",
+        "src": "山东大学就业信息网",
+        "url": "https://jobcareer.sdu.edu.cn/eweb/jygl/index.so?id=Y5khkxk3HcP57KTzmVj9n9&type=ssoXnzpView",
+        "why": "国有股份制寿险，注册资本 170 亿；2027 届 40 人，同时接受 2025/2026 届择业期未就业毕业生，简历截止 12/15",
+        "deadline": "2026-12-15",
+        "region": "济南"
+      },
+      {
+        "t": "山东省农村信用社联合社2027年度信息科技类校园招聘（40人 · 15-20K）",
+        "src": "中国科学技术大学就业信息网",
+        "url": "https://job.ustc.edu.cn/Jobinformation/list.aspx?itemid=310140",
+        "why": "省联社信息科技岗，计算机/软件/大数据/网安专业，硕士 30 岁以下；邮件报名截止 12/19，薪资明码 15-20K",
+        "deadline": "2026-12-19",
+        "region": "济南"
+      },
+      {
+        "t": "济南城市建设集团有限公司招聘公告",
+        "src": "山东中公教育网",
+        "url": "https://sd.offcn.com/html/2026/12/602624.html",
+        "why": "市属国企，笔试 40% + 面试 60%；报名 11/30—12/4 17:00，邮件报名，材料清单写得很细，可当「国企投递材料模板」给学生看",
+        "deadline": "2026-12-04",
+        "region": "济南"
+      },
+      {
+        "t": "济宁市属国有企业招聘67人公告",
+        "src": "大众网济宁",
+        "url": "https://jining.dzwww.com/yw/202612/t20261202_18352180.htm",
+        "why": "市属国企 67 人，网上报名截止 12/6 17:30；限报一岗、初审通过不可改，提醒学生别压哨报",
+        "deadline": "2026-12-06",
+        "region": "济宁"
+      },
+      {
+        "t": "一汽解放青岛汽车有限公司校园招聘 · 营销专项（6人 · 本科可投）",
+        "src": "海南大学就业信息网",
+        "url": "https://jyxt.hainanu.edu.cn/frontpage/hainanu/html/recruitmentinfoForm.html?&positionDetailId=a076b2e736904ea29479aae5d512ebbf",
+        "why": "央企子公司，汽车营销工程师 6 人，本科即可、六险二金包住宿；明确要求本科四级 426 分以上，可当「硬门槛自查」案例",
+        "deadline": "",
+        "region": "青岛"
+      }
+    ],
+    "local": []
+  },
+  "sources": [
+    { "name": "山东省人社厅", "ok": true, "n": 1 },
+    { "name": "山东大学就业网", "ok": true, "n": 1 },
+    { "name": "中科大就业网", "ok": true, "n": 1 },
+    { "name": "大众网济宁", "ok": true, "n": 1 },
+    { "name": "区县政府网", "ok": true, "n": 2 }
+  ]
+}

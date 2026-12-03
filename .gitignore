@@ -1,0 +1,4 @@
+# 这里只放两个 json，其他一律不许进（push_feed.sh 有白名单闸门）
+*.log
+.DS_Store
+node_modules/
