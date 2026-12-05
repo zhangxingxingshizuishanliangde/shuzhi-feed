@@ -1,0 +1,11 @@
+{
+  "_说明": "内容通道端点配置。客户端启动时先读这个文件，拿到最新分发地址；读不到就用包内写的。只含 URL，不含任何内容正文。",
+  "_用途": "换分发方（比如从 Gitee 换到 jsDelivr）时只改这个文件，客户端下一个页面就生效，不用重新打包装版。",
+  "_顺序": "第一个能通的就用，后面的当兜底。",
+  "version": 1,
+  "updatedAt": "2026-12-05T23:10:00+08:00",
+  "bases": [
+    "https://gitee.com/shuzhifudoayuan/shuzhi-feed/raw/master"
+  ],
+  "note": "GitHub 通道开通后，把 fastly / gcore 两条 jsDelivr 地址放在这个数组最前面。"
+}
