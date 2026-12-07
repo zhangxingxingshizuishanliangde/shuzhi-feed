@@ -4,8 +4,10 @@
   "_顺序": "第一个能通的就用，后面的是兜底。客户端若读不到本文件，自动回落包内地址。",
   "_注意": "只放 URL。文件里不要出现任何热点/评论正文，否则会被内容审核拦。",
   "version": 1,
-  "updatedAt": "2026-12-05T15:11:28.317Z",
+  "updatedAt": "2026-12-07T12:58:35.478Z",
   "bases": [
+    "https://fastly.jsdelivr.net/gh/zhangxingxingshizuishanliangde/shuzhi-feed@main",
+    "https://gcore.jsdelivr.net/gh/zhangxingxingshizuishanliangde/shuzhi-feed@main",
     "https://gitee.com/shuzhifudoayuan/shuzhi-feed/raw/master"
   ]
 }
