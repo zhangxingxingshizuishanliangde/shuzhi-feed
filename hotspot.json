@@ -1,7 +1,7 @@
 {
   "date": "2026-12-10",
-  "at": 1796910303238,
-  "atText": "21:45",
+  "at": 1796910576116,
+  "atText": "21:49",
   "items": {
     "edu": [
       {
@@ -138,6 +138,12 @@
         "t": "骗子用WPS协作文档伪造“个人补贴申办”，沈阳研一学生填卡号验证码被扣3500元",
         "src": "东北新闻网（辽宁频道）",
         "url": "https://liaoning.nen.com.cn/network/liaoningnews/lnnewsshehuifazhi/2026/12/10/985338026584445037.shtml",
+        "why": "可做：案例分析、舆情处置演练"
+      },
+      {
+        "t": "大连一高校学生投诉酒店早餐异物，4天后被辅导员质问投诉原因，警方已就侵犯隐私立案",
+        "src": "澎湃新闻",
+        "url": "https://www.thepaper.cn/newsDetail_forward_34662594",
         "why": "可做：案例分析、舆情处置演练"
       }
     ],
@@ -276,6 +282,6 @@
   "ver": "178",
   "updatedBy": "workbuddy-cron",
   "merged": {
-    "cs": 3
+    "cs": 4
   }
 }
